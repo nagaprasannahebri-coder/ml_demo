@@ -1,0 +1,8 @@
+name: Call Reusable Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  call-reusable:
+    uses: nagprasannahebri/mlops_demo/.github/workflows/main.yml@main
